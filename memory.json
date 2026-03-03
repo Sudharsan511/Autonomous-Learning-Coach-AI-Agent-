@@ -1,0 +1,24 @@
+{
+    "history": [
+        {
+            "goal": "learn DSA in 5 days",
+            "score": 40,
+            "strategy": "Concept Rebuild Mode"
+        },
+        {
+            "goal": "learn DSA in 5 days",
+            "score": 90,
+            "strategy": "Advanced Challenge Mode"
+        },
+        {
+            "goal": "learn DSA in 5 days",
+            "score": 90,
+            "strategy": "Advanced Challenge Mode"
+        },
+        {
+            "goal": "Study DSA in 5 days",
+            "score": 40,
+            "strategy": "Concept Rebuild Mode"
+        }
+    ]
+}
