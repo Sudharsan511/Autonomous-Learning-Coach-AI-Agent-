@@ -19,6 +19,31 @@
             "goal": "Study DSA in 5 days",
             "score": 40,
             "strategy": "Concept Rebuild Mode"
+        },
+        {
+            "goal": "teach me OS in 2days",
+            "score": 58,
+            "level": "Intermediate"
+        },
+        {
+            "goal": "learn DSA in 5 days ",
+            "score": 78,
+            "level": "Advanced"
+        },
+        {
+            "goal": "learn DSA in 5days",
+            "score": 67,
+            "level": "Intermediate"
+        },
+        {
+            "goal": "learn DSA in 5days",
+            "score": 77,
+            "level": "Advanced"
+        },
+        {
+            "goal": "study DSA in 5days",
+            "score": 68,
+            "level": "Intermediate"
         }
     ]
 }
